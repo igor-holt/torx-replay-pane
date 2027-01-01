@@ -1,0 +1,6 @@
+{
+  "name": "torx-replay-pane",
+  "description": "The TORX Replay benchmark pane for Claude Code",
+  "owner": { "name": "Igor Holt" },
+  "plugins": [{ "name": "torx-replay-pane", "source": "./" }]
+}

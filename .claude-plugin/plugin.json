@@ -1,0 +1,14 @@
+{
+  "name": "torx-replay-pane",
+  "displayName": "TORX Replay Pane",
+  "version": "0.1.0",
+  "description": "A pane beside the chat showing the TORX Replay 30-seed HyperNEAT CPU benchmark: arm errors, every paired seed, and what the data does and does not support.",
+  "author": {
+    "name": "Igor Holt"
+  },
+  "homepage": "https://github.com/igor-holt/torx-replay-pane",
+  "repository": "https://github.com/igor-holt/torx-replay-pane",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "supportUrl": "https://github.com/igor-holt/torx-replay-pane/issues"
+}
